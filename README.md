@@ -12,7 +12,7 @@
   <code>OPEN TO INTERNSHIPS</code>
 </p>
 
-<h1 align="center">KANDULA PAUL SAKETH MAURYA</h1>
+<h1 align="center">Kandula Paul Saketh Maurya</h1>
 
 <p align="center">
   <strong>Web &amp; App Developer · CSE @ AU Vizag · Hackathon Builder</strong><br>
@@ -178,6 +178,25 @@ Computer Science Engineering student at Andhra University, Vizag. I like practic
   </tr>
 </table>
 
+### 🛡️ COMPUTER VISION — INTERNSHIP PROJECTS
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ 11 / DEEPGUARD</h3>
+      <p>A local face-screening prototype for photos, sampled video and webcam feeds, with per-face review and model-attention overlays.</p>
+      <p><code>PYTHON</code> <code>TENSORFLOW</code> <code>OPENCV</code> <code>FLASK</code></p>
+      <a href="https://github.com/MauryaKandula/deepguard-ai">OPEN MISSION ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚗 12 / DRIVE-SAFE</h3>
+      <p>A local driver-monitoring lab exploring eye closure, yawning and head movement, with trip summaries for stationary demonstrations.</p>
+      <p><code>PYTHON</code> <code>MEDIAPIPE</code> <code>OPENCV</code> <code>FLASK</code></p>
+      <a href="https://github.com/MauryaKandula/drive-safe-ai">OPEN MISSION ↗</a>
+    </td>
+  </tr>
+</table>
+
 ## 03 / LOADOUT
 
 | BUILD TYPE | TOOLS |
@@ -188,7 +207,7 @@ Computer Science Engineering student at Andhra University, Vizag. I like practic
 | **Desktop AI HUD** | JavaScript · Electron · Node.js · whisper.cpp |
 | **Web foundations** | HTML · CSS · JavaScript |
 | **Space arena** | React · TypeScript · Colyseus · WebSockets |
-| **Applied ML** | Python · scikit-learn · Streamlit |
+| **Applied ML** | Python · TensorFlow · OpenCV · scikit-learn · Streamlit |
 
 ### BUILD LOOP
 
